@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Webly</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #4a90e2;
+            --dark: #2c3e50
+        }
+
+        .navbar {
+            background: var(--primary) !important
+        }
+
+        .bg-primary {
+            background-color: var(--primary) !important
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary)
+        }
+
+        .text-primary {
+            color: var(--primary) !important
+        }
+
+        .hero {
+            background: linear-gradient(135deg,var(--primary),var(--dark));
+            padding: 120px 0 60px;
+            color: #fff
+        }
+
+        footer {
+            background: var(--dark);
+            color: #fff;
+            padding: 40px 0 20px;
+            margin-top: 60px
+        }
+
+            footer a {
+                color: #ccc;
+                text-decoration: none
+            }
+
+                footer a:hover {
+                    color: #fff
+                }
+
+        .section {
+            padding: 60px 0
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="Home.html"><i class="fas fa-globe me-2"></i>Webly</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="Home.html">Ana Səhifə</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">Haqqımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Services.html">Xidmətlər</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Portfolio.html">Portfel</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="News.html">Xəbərlər</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Career.html">Karyera</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contact.html">Əlaqə</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Blog</h1>
+            <p class="lead">Son yazılarımız</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" class="card-img-top" alt="Blog">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Dizaynın Gələcəyi</h5>
+                            <p class="card-text">Müasir web dizayn tendensiyaları və gələcək inkişaflar haqqında</p>
+                            <small class="text-muted"><i class="fas fa-calendar me-2"></i>15 Yanvar 2024</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600" class="card-img-top" alt="Blog">
+                        <div class="card-body">
+                            <h5 class="card-title">SEO Əsasları</h5>
+                            <p class="card-text">Axtarış sistemlərində yüksək mövqe üçün əsas prinsiplər</p>
+                            <small class="text-muted"><i class="fas fa-calendar me-2"></i>10 Yanvar 2024</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" class="card-img-top" alt="Blog">
+                        <div class="card-body">
+                            <h5 class="card-title">Mobil Tətbiqlərin Önəmi</h5>
+                            <p class="card-text">İşgüzar həyatda mobil tətbiqlərin rolu və əhəmiyyəti</p>
+                            <small class="text-muted"><i class="fas fa-calendar me-2"></i>5 Yanvar 2024</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-globe me-2"></i>Webly</h5>
+                    <p>Müasir web həlləri ilə biznesinizi növbəti səviyyəyə qaldırın</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Səhifələr</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="Home.html">Ana Səhifə</a></li>
+                        <li><a href="About.html">Haqqımızda</a></li>
+                        <li><a href="Services.html">Xidmətlər</a></li>
+                        <li><a href="Portfolio.html">Portfel</a></li>
+                        <li><a href="Contact.html">Əlaqə</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Əlaqə</h5>
+                    <p><i class="fas fa-phone me-2"></i>+994 12 345 67 89</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@webly.az</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>Bakı, Azərbaycan</p>
+                </div>
+            </div>
+            <hr class="text-white-50">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 Webly. Bütün hüquqlar qorunur. | <a href="PrivacyPolicy.html">Məxfilik Siyasəti</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
